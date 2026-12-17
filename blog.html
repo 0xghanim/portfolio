@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#0b1017">
     <title>Write-ups | 0xGhanim</title>
     <script>try { document.documentElement.dataset.theme = localStorage.getItem("portfolio-theme-v2") || "dark"; } catch (error) { document.documentElement.dataset.theme = "dark"; }</script>
-    <link rel="stylesheet" href="styles.css?v=15">
-    <script src="theme.js?v=10" defer></script>
+    <link rel="stylesheet" href="styles.css?v=26">
+    <script src="theme.js?v=26" defer></script>
   </head>
   <body>
     <div class="site-shell">
@@ -36,11 +36,60 @@
           CTF solutions, lab notes, methodology, and security research. New Medium posts appear here automatically.
         </p>
 
-        <section class="blog-grid" id="blog-grid" aria-live="polite" aria-busy="true">
-          <div class="skeleton"></div>
-          <div class="skeleton"></div>
-          <div class="skeleton"></div>
-        </section>
+        <div class="feed-loading" id="feed-loading" aria-live="polite" aria-busy="true">
+          <div class="feed-status">
+            <span class="feed-spinner" aria-hidden="true"></span>
+            <div class="feed-status-copy">
+              <p class="feed-status-title">Loading write-ups</p>
+              <p class="feed-status-text" data-loading-status>Fetching posts from Medium...</p>
+            </div>
+            <div class="feed-progress" aria-hidden="true"><span data-loading-progress></span></div>
+          </div>
+
+          <div class="blog-grid" aria-hidden="true">
+            <article class="skeleton-post">
+              <div class="skeleton-thumb"></div>
+              <div class="skeleton-body">
+                <span class="skeleton-line w-90"></span>
+                <span class="skeleton-line w-70"></span>
+                <span class="skeleton-line w-95"></span>
+                <span class="skeleton-line w-55"></span>
+                <div class="skeleton-meta">
+                  <span class="skeleton-line w-30"></span>
+                  <span class="skeleton-line w-35"></span>
+                </div>
+              </div>
+            </article>
+            <article class="skeleton-post">
+              <div class="skeleton-thumb"></div>
+              <div class="skeleton-body">
+                <span class="skeleton-line w-85"></span>
+                <span class="skeleton-line w-65"></span>
+                <span class="skeleton-line w-90"></span>
+                <span class="skeleton-line w-45"></span>
+                <div class="skeleton-meta">
+                  <span class="skeleton-line w-30"></span>
+                  <span class="skeleton-line w-35"></span>
+                </div>
+              </div>
+            </article>
+            <article class="skeleton-post">
+              <div class="skeleton-thumb"></div>
+              <div class="skeleton-body">
+                <span class="skeleton-line w-80"></span>
+                <span class="skeleton-line w-75"></span>
+                <span class="skeleton-line w-92"></span>
+                <span class="skeleton-line w-50"></span>
+                <div class="skeleton-meta">
+                  <span class="skeleton-line w-30"></span>
+                  <span class="skeleton-line w-35"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <section class="blog-grid" id="blog-grid" aria-live="polite" hidden></section>
       </main>
 
       <footer class="site-footer">
@@ -56,7 +105,7 @@
       </footer>
     </div>
     <script src="config.js"></script>
-    <script src="app.js?v=3"></script>
-    <script src="blog.js?v=2"></script>
+    <script src="app.js?v=26"></script>
+    <script src="blog.js?v=26"></script>
   </body>
 </html>
